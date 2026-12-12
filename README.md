@@ -1,10 +1,12 @@
 <!-- <img align='right' src="https://github-readme-stats.vercel.app/api?username=yusuufaslan&show_icons=true"> -->
 
-# Hey, I'm Yusuf ASLAN! 
-I'm a senior computer engineering student at Istanbul Technical University.
-For more detailed information about me, you can check my LinkedIn account. &#8595;
+I'm an AI Researcher and Data Scientist at the TÜBİTAK BİLGEM Artificial Intelligence Institute, where I work on Turkish large language models and multimodal AI, including the BİLGE language model family. My work covers the full pipeline, from building training data to training models at scale, evaluating them and deploying them, across LLMs, vision-language models (VLMs), embedding models and OCR.
 
-# NOTE: There are many other projects I have implemented by myself or as a group project but they are either private repositories or not published yet.  
+I built Turkish data pipelines in the team that compiled a ~1 trillion-word Turkish corpus for LLM training, and contributed to the pretraining and supervised fine-tuning of Turkish LLMs. I run multi-node, multi-GPU training on HPC clusters, and I have trained VLMs, OCR models, multimodal embedding models and ModernBERT-based Turkish encoders from scratch. I also developed an open Turkish embedding model by converting a 1B decoder-only LLM into a bidirectional encoder, and co-authored TR-TEB: Turkish Text Embedding Benchmark (LREC 2026). On the deployment side, I serve models with vLLM and SGLang and build RAG pipelines and AI agents.
+
+Beyond research, I'm a technical advisor on 20+ public- and private-sector AI projects, and I contributed to the Türkiye Artificial Intelligence Action Plan (2026–2030) as part of the TÜBİTAK BİLGEM team.
+
+I started my career in software engineering, working on backend, full-stack, mobile and cloud development at BSH, OBSS, ASELSAN and TÜBİTAK BİLGEM. That engineering background shapes how I approach AI: I build systems that scale and are designed around real-world needs.  
 
 
 [![](https://img.shields.io/badge/Add%20Contact-LinkedIn-blue)](https://www.linkedin.com/in/yusuf-aslan-47052b1b6/)
